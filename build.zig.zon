@@ -17,7 +17,7 @@
     // Internet connectivity.
     .dependencies = .{
         .zg = .{
-            .url = "https://github.com/Syndica/zig-deps-mirror/releases/download/zg-v0.15.3/v0.15.3.tar.gz",
+            .url = "https://github.com/Syndica/zig-deps-mirror/releases/download/zg-v0.15.4/v0.15.4.tar.gz",
             .hash = "zg-0.15.3-oGqU3P5ItAJHmwDLfzX6sg6Xc5MhSJU2TctHfWu_sKLv",
         },
     },
